@@ -1,0 +1,48 @@
+# Secrets and environment files
+.env
+.env.*
+!.env.example
+
+# Python environments and cache
+venv/
+.venv/
+env/
+__pycache__/
+*.py[cod]
+
+# IDE
+.vscode/
+.idea/
+
+# Logs and temporary files
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Raw and processed datasets
+data/*
+!data/README.md
+
+# Model artifacts: keep only final inference artifacts
+models/*
+!models/xgboost_default.joblib
+!models/isolation_forest.joblib
+!models/preprocessor.joblib
+
+# Reports: keep selected summary outputs only
+outputs/reports/*
+!outputs/reports/final_test_metrics.csv
+!outputs/reports/supervised_model_leaderboard.csv
+!outputs/reports/refined_threshold_comparison.csv
+!outputs/reports/combined_risk_anomaly_summary.csv
+!outputs/reports/fraud_risk_level_summary.csv
+!outputs/reports/shap_global_feature_importance.csv
+
+# Local diagnostic scripts
+diagnose_prediction_mismatch.py
+diagnose_transformed_input.py
+diagnose_xgboost_artifact.py

@@ -1,0 +1,5 @@
+combined_signal,transactions,actual_fraud,xgb_flagged,anomaly_flagged,average_fraud_score,average_anomaly_score,actual_fraud_rate
+Neither model raises concern,100291,138,0,0,0.0011636046,0.4491375792978528,0.001375995852070475
+Anomaly model only,450,40,0,450,0.056509018,0.5849353908401093,0.08888888888888889
+Both models raise concerns,720,674,720,720,0.93616766,0.6055468543575411,0.9361111111111111
+Fraud model only,332,268,332,0,0.8025148,0.5519071533133336,0.8072289156626506

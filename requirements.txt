@@ -1,0 +1,43 @@
+
+# Data Processing
+pandas
+numpy
+
+# Data Visualization
+matplotlib
+seaborn
+plotly
+
+# Machine Learning
+scikit-learn
+xgboost
+imbalanced-learn
+
+# Explainable AI
+shap
+
+# Backend
+fastapi
+uvicorn[standard]
+pydantic
+
+# Database
+sqlalchemy
+pymysql
+
+# Frontend
+streamlit
+
+# Model Persistence
+joblib
+
+# Environment
+python-dotenv
+
+# Development and Testing
+jupyter
+pytest
+httpx
+
+# HTTP client
+requests
