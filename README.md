@@ -1063,6 +1063,36 @@ Potential areas of further development include:
 Developed as an end-to-end machine learning and software engineering project exploring fraud detection, anomaly intelligence, explainable AI, and backend integration.
 
 
+---
+
+## 📸 Application Screenshots
+
+ARGUS provides an interactive fraud detection dashboard, transaction-level risk assessment, and investigation capabilities.
+
+### 1. Main Dashboard
+
+Overview of fraud activity, transaction patterns, and financial risk indicators.
+
+![ARGUS Main Dashboard](docs/screenshot/main-dashboard.png)
+
+### 2. Critical Transaction Detection
+
+Transaction-level fraud assessment showing fraud probability, anomaly score, and risk classification.
+
+![ARGUS Critical Transaction](docs/screenshot/critical-transaction.png)
+
+### 3. Live Transaction Prediction
+
+Demonstration of the live prediction workflow and model-generated risk assessment.
+
+![ARGUS Live Prediction](docs/screenshot/live-prediction.png)
+
+### 4. Transaction Analysis
+
+Transaction-level analysis supporting fraud investigation and risk monitoring.
+
+![ARGUS Transaction Analysis](docs/screenshot/transaction-analysis.png)
+
 
 \*\*Repository:\*\* `argus-sentinel`
 
