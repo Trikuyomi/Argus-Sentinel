@@ -46,9 +46,35 @@ ARGUS addresses this problem through a combined detection architecture:
 
 \- \*\*Interactive dashboard:\*\* Streamlit provides a user-facing interface.
 
+##2. 📸 Application Screenshots
 
+ARGUS provides an interactive fraud detection dashboard, real-time transaction risk assessment, and transaction-level investigation capabilities.
 
-\## 2. System Architecture
+### 1. Main Dashboard
+
+The central dashboard presents an overview of fraud activity, transaction patterns, and financial risk indicators.
+
+![ARGUS Main Dashboard](docs/screenshot/main-dashboard.png)
+
+### 2. Critical Transaction Detection
+
+Demonstrates transaction-level fraud assessment, including fraud probability, anomaly score, and risk classification.
+
+![ARGUS Critical Transaction Detection](docs/screenshot/critical-transaction.png)
+
+### 3. Live Transaction Prediction
+
+Shows the live prediction workflow and model-generated risk assessment for an individual transaction.
+
+![ARGUS Live Transaction Prediction](docs/screenshot/live-prediction.png)
+
+### 4. Transaction Analysis
+
+Displays transaction-level analysis to support fraud investigation and risk monitoring.
+
+![ARGUS Transaction Analysis](docs/screenshot/transaction-analysis.png)
+
+\## 3. System Architecture
 
 
 
