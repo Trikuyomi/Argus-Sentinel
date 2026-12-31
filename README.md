@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="docs/screenshot/ARGUS%20Sentinel_%20AI%20Fraud%20Detection%20banner.png" alt="ARGUS - AI Fraud Detection Banner" width="100%" />
+</p>
+
 \# ARGUS
 
 \### Intelligent Financial Fraud Detection \& Risk Intelligence System
